@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Example Feed</title>
+    <item>
+      <guid>article-0001sadasdsadasd</guid>
+      <title>Minimal Story with AVIF image</title>
+      <description>Text of the minimal story one</description>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/rss/itool-sample-avif-1920x1080.avif"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/rss/sample1.heif"/>
+    </item>
+  </channel>
+</rss>

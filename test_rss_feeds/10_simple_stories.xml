@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>10 Simple Stories Feed</title>
+    <item>
+      <guid>article-0001-10_simple_stories</guid>
+      <title>Simple Story 1</title>
+      <description>Text of simple story 1</description>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/main/2.png"/>
+    </item>
+  </channel>
+</rss>

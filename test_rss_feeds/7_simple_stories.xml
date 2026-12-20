@@ -3,48 +3,69 @@
      xmlns:media="http://search.yahoo.com/mrss/"
      xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>10 Simple Stories Feed</title>
+    <title>7 Simple Stories Feed</title>
     <item>
       <guid>article-0001-10_simple_stories</guid>
       <title>Simple Story 1</title>
       <description>7 drivers were cited for driving without a license during a DUI and driver’s license checkpoint in Vista, the San Diego County Sheriff’s Office announced Friday. Deputies from the Vista Sheriff’s Station conducted the checkpoint Thursday from about 6-10 p.m. in the 700 block of Olive Avenue. During the operation, 161 vehicles passed through the checkpoint, with 114 pulled in for screening, according to the Sheriff’s Office.</description>
-      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/parser_image.png"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/1.webp"/>
     </item>
     <item>
       <guid>article-0002-10_simple_stories</guid>
       <title>Simple Story 2</title>
       <description>7 drivers were cited for driving without a license during a DUI and driver’s license checkpoint in Vista, the San Diego County Sheriff’s Office announced Friday. Deputies from the Vista Sheriff’s Station conducted the checkpoint Thursday from about 6-10 p.m. in the 700 block of Olive Avenue. During the operation, 161 vehicles passed through the checkpoint, with 114 pulled in for screening, according to the Sheriff’s Office.</description>
-      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/parser_image.png"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/1.webp"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/2.jpeg"/>
     </item>
     <item>
       <guid>article-0003-10_simple_stories</guid>
       <title>Simple Story 3</title>
       <description>7 drivers were cited for driving without a license during a DUI and driver’s license checkpoint in Vista, the San Diego County Sheriff’s Office announced Friday. Deputies from the Vista Sheriff’s Station conducted the checkpoint Thursday from about 6-10 p.m. in the 700 block of Olive Avenue. During the operation, 161 vehicles passed through the checkpoint, with 114 pulled in for screening, according to the Sheriff’s Office.</description>
-      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/parser_image.png"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/1.webp"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/2.jpeg"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/3.jpg"/>
     </item>
     <item>
       <guid>article-0004-10_simple_stories</guid>
       <title>Simple Story 4</title>
       <description>7 drivers were cited for driving without a license during a DUI and driver’s license checkpoint in Vista, the San Diego County Sheriff’s Office announced Friday. Deputies from the Vista Sheriff’s Station conducted the checkpoint Thursday from about 6-10 p.m. in the 700 block of Olive Avenue. During the operation, 161 vehicles passed through the checkpoint, with 114 pulled in for screening, according to the Sheriff’s Office.</description>
-      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/parser_image.png"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/1.webp"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/2.jpeg"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/3.jpg"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/4.heif"/>
     </item>
     <item>
       <guid>article-0005-10_simple_stories</guid>
       <title>Simple Story 5</title>
       <description>7 drivers were cited for driving without a license during a DUI and driver’s license checkpoint in Vista, the San Diego County Sheriff’s Office announced Friday. Deputies from the Vista Sheriff’s Station conducted the checkpoint Thursday from about 6-10 p.m. in the 700 block of Olive Avenue. During the operation, 161 vehicles passed through the checkpoint, with 114 pulled in for screening, according to the Sheriff’s Office.</description>
-      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/parser_image.png"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/1.webp"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/2.jpeg"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/3.jpg"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/4.heif"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/5.avif"/>
     </item>
     <item>
       <guid>article-0006-10_simple_stories</guid>
       <title>Simple Story 6</title>
       <description>7 drivers were cited for driving without a license during a DUI and driver’s license checkpoint in Vista, the San Diego County Sheriff’s Office announced Friday. Deputies from the Vista Sheriff’s Station conducted the checkpoint Thursday from about 6-10 p.m. in the 700 block of Olive Avenue. During the operation, 161 vehicles passed through the checkpoint, with 114 pulled in for screening, according to the Sheriff’s Office.</description>
-      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/parser_image.png"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/1.webp"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/2.jpeg"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/3.jpg"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/4.heif"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/5.avif"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/6.png"/>
     </item>
     <item>
       <guid>article-0007-10_simple_stories</guid>
       <title>Simple Story 7</title>
       <description>7 drivers were cited for driving without a license during a DUI and driver’s license checkpoint in Vista, the San Diego County Sheriff’s Office announced Friday. Deputies from the Vista Sheriff’s Station conducted the checkpoint Thursday from about 6-10 p.m. in the 700 block of Olive Avenue. During the operation, 161 vehicles passed through the checkpoint, with 114 pulled in for screening, according to the Sheriff’s Office.</description>
-      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/parser_image.png"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/1.webp"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/2.jpeg"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/3.jpg"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/4.heif"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/5.avif"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/6.png"/>
+      <media:content type="image/png" url="https://raw.githubusercontent.com/b-b-asd/FCN-test-files/refs/heads/parser/test_feeds_images/7.png"/>
     </item>
   </channel>
 </rss>
